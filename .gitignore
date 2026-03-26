@@ -1,0 +1,14 @@
+# Obsidian vault data (too large to commit)
+Gemini_Conversations/
+conversations_obsidian/
+
+# OS files
+.DS_Store
+.AppleDouble
+
+# Claude settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
